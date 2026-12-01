@@ -14,9 +14,9 @@
 
 ---
 
-## Mini bio
+## 
 
-> Oi, eu sou a Maria Laura, tenho 18 anos e sou de Recife. Estudo Ciência da Computação na CESAR School e estou aprendendo a programar na prática, com **Python**, **JavaScript**, **HTML**, **CSS** e **Arduino**. Já fiz intercâmbio na Holanda, falo inglês e gosto muito de ler.
+> Oi, eu sou a Maria Laura, tenho 18 anos e sou de Recife. Estudo Ciência da Computação na CESAR School e estou aprendendo a programar na prática, com **Python**, **JavaScript**, **HTML**, **CSS** e **Arduino**. Possuo inglês intermediário e gosto muito de ler.
 
 ---
 
@@ -24,8 +24,7 @@
 
 - Programação e desenvolvimento web
 - Cibersegurança
-- Eletrônica e prototipagem com Arduino
-- Tecnologia para o transporte público e a mobilidade urbana
+- UX|UI Design
 
 ---
 
@@ -58,13 +57,8 @@
 
 ---
 
-## Estudando agora
 
-1. Fundamentos da programação
-2. Manipulação de arquivos
-3. Tratamento de erros
 
----
 
 ## Formação e cursos
 
